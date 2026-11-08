@@ -1,4 +1,3 @@
-"""Главный класс приложения, управляющий окном и циклом анимации."""
 
 import tkinter as tk
 from src.models.animation_model import PolarRoseModel
